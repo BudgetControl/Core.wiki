@@ -22,3 +22,8 @@ php version >= 8.2
 * Make migration DB docker exec budgetcontrol-core php artisan migrate --seed
 
 # Enviroment variable configurations
+* APP_ENV=dev if DEV activate some example data, if PROD activate a mandatory seed data
+* APP_DEBUG=true activate a log verbosity
+* APP_DISABLE_AUTH=true disable the auth token middleware
+* CACHE_DRIVER=file setting for determinate the cache system type 
+* LANG=it setup the BE language 
