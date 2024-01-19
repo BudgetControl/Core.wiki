@@ -18,6 +18,8 @@ php version >= 8.2
 * Enjoy
    insert url http://localhost:3000/ ( api/incoming )
 
+"budgetcontrol-proxy" is not mandatory for dev installation
+
 ### Usage
 * Make migration DB docker exec budgetcontrol-core php artisan migrate --seed
 
