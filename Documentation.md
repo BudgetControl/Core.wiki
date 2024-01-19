@@ -9,6 +9,8 @@ php version >= 8.2
 * Creation of the dockerfile container
    docker-compose -f docker-compose.yml -f docker-compose.dev.yml up -d
 * Wait composer install into docker container are finished
+* Restart apache
+   docker exec budgetcontrol-core service apache2 restart
 * Generate cache file
    docker exec budgetcontrol-core php artisan config:cache
 * Make migrations
